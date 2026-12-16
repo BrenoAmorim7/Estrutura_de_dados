@@ -4,7 +4,7 @@
 vermelho = "\033[91m"
 verde    = "\033[92m"
 amarelo  = "\033[93m"
-rosa  = "\033[95m"
+rosa  =  "\033[95m"
 ciano    = "\033[96m"
 reset    = "\033[0m"
 
@@ -32,7 +32,8 @@ class PilhaPecas:
         self.topo = None
 
     def remover_peca(self, peca):   
-                                 #retira uma peça uma peça do carro e coloca na cabeça da pilha
+                            
+                                #retira uma peça uma peça do carro e coloca na cabeça da pilha
         novo = Node(peca)
         novo.prox = self.topo
         self.topo = novo
@@ -77,7 +78,6 @@ class PilhaPecas:
             print(f"  {ordem}º a recolocar: {aux.dado}")
             aux = aux.prox
             ordem += 1
-
 
 def menu():
 
