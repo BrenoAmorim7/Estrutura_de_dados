@@ -88,6 +88,7 @@ def menu():
             break
         print("use uma placa válida: use de 5 a 8 letras/números.")
 
+
     pilha = PilhaPecas()
     while True:
         print(f"\n--- Carro {carro} ---")
