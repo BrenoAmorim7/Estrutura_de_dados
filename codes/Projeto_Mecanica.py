@@ -6,8 +6,6 @@ verde    = "\033[92m"
 amarelo  = "\033[93m"
 rosa  = "\033[95m"
 ciano    = "\033[96m"
-azul     = "\033[94m"
-cinza    = "\033[90m"
 reset    = "\033[0m"
 
 
