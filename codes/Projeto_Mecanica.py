@@ -105,36 +105,36 @@ def menu():
         if op == "1":
             nome = input("Peça: ").strip()
             posicao = input("Posição: ").strip()
-            if pilha.buscar(nome):
+            if pilha.buscar(nome): #Chama a função buscar para verificar repetição Big O(n)
                 print("Essa peça já foi removida.")
             else:
                 pilha.remover_peca(Peca(nome, posicao))
                 print("Registrada.")
         elif op == "2":
-            peca = pilha.recolocar_peca()
+            peca = pilha.recolocar_peca() #Big O(1), mexe só no topo
             print(f"Recolocar: {peca}" if peca else "Não há peças para recolocar.")
         elif op == "3":
-            peca = pilha.ver_proxima()
+            peca = pilha.ver_proxima() #Big O(1), mostra o topo
             print(peca if peca else "Você não desmontou nenhuma peça.")
         elif op == "4":
-            achado = pilha.buscar(input("Peça: ").strip())
+            achado = pilha.buscar(input("Peça: ").strip()) #Big O(n), usa a função buscar
             if achado:
                 print(f"{achado[0]} - {achado[1]} peça(s) por cima")
             else:
                 print("Peça não encontrada!!")
         elif op == "5":
-            pilha.listar()
+            pilha.listar() #Big O(n)
         elif op == "6":
-            ok = pilha.trocar_danificada(input("Peça: ").strip())
+            ok = pilha.trocar_danificada(input("Peça: ").strip()) #Usa buscar, Big O(n)
             print("Peça trocada." if ok else "Peça não encontrada.")
         elif op == "0":
             if pilha.topo is not None:
                 print("Atenção: ainda há peças fora do carro!")
-                pilha.listar()
+                pilha.listar() #Big O(n) se ainda tiverem peças para voltarem ao carro
             break
         else:
             print("Opção inválida.")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__": #Não rodar imediatamente quando chamar este módulo em outro arquivo
     menu()
