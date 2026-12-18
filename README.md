@@ -13,8 +13,10 @@ Por que uma pilha?
 - A ordem de remontagem é sempre o inverso da ordem de desmontagem
 - Inserir e remover só acontecem na cabeça
 - A lista encadeada cresce conforme a necessidade, sem tamanho fixo
-Algumas das operações criadas
-O| Opção | Operação | Descrição |
+Algumas das operações criadas:
+
+
+| Opção | Operação | Descrição |
 |-------|----------|-----------|
 | 1 | Remover peça | Registra a peça que você removeu do carro e coloca na cabeça da pilha |
 | 2 | Recolocar peça | Tira da pilha e mostra a próxima peça pra colocar, que está na cabeça da pilha |
