@@ -51,3 +51,17 @@ Opção: 1
 Peça: Roda
 Posição: dianteira esquerda
 remoçao registrada
+
+Estrutura de como ficou o codigo:
+
+codes/
+└── Projeto_Mecanica.py
+ ├── Peca          # dados da peça (nome, posição, se é nova)
+    ├── Node          # nó da lista encadeada
+    ├── PilhaPecas    # a pilha e suas operações
+    └── menu()        # interface de terminal
+
+Trabalho feito pra apresentação na disciplina Estrutura de dados, UEPB CAMPUS VII , curso Ciencia de dados pelos integrantes:
+Breno nunes amorim – Github -> BrenoAmorim7
+Gustavo Gomes Martins – Github -> dechillon
+Willian Gomes Andrade – Github -> willian-datascientist
