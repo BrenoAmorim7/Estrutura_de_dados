@@ -36,3 +36,24 @@ Mostra todas as peças na ordem em que elas tem que  ser colocadas
 Trocar danificada
 Marca na lista que a peça foi trocada, nao altera a posição na lista
 Fizemos alguns tratamentos para: pilha sem nada, peça que nao existe, duplicatas, placa de carro invalida e se escolher a opção de sair e tiver peças na bancada
+
+Como executa?
+Voce so precisa do  Python 3.8+  instalado
+So usar :
+git clone https://github.com/BrenoAmorim7/Estruturas_de_dados.git
+cd Estruturas_de_dados
+python codes/Projeto_Mecanica.py
+uma demonstração de como fica o codigo rodando:
+placa do carro em serviço (ex.: ABC1D23): ABC1D23
+--- Carro ABC1D23 ---
+1-Remover peça
+2-Recolocar peça
+3-Ver próxima
+4-Buscar peça
+5-Listar remontagem
+6-Trocar danificada
+0-Sair
+Opção: 1
+Peça: Roda
+Posição: dianteira esquerda
+remoçao registrada
