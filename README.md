@@ -8,3 +8,31 @@ Um resumo do cenario :
 Em uma oficina automotiva  para chegar a uma peça do fundo do motor ou chegar à uma peça que demanda tirar varias outras peças antes, e na hora de montar o mecanico tem que fazer o inverso.
 Oque pode trazer problemas como por exemplo: um mecanico so pra muitos serviços,enquanto ele espera a peça de um determinado carro chegar ele trabalha em outros carros, e o tempo que a peça pode chegar é relativo então se demorar muito a chegar as vezes por conta de ter muitos outros serviços o mecanico pode se confundir ou esqueçer onde determinada peça era na hora de montar. 
 Outro caso plausivel seria no caso do mecanico contrarar um ajudante, por ele ter pouca experiência é comum que se esqueça de como remontar , então desenvolvemos um algoritmo justamente pra ajudar com casos como esses apresentados, um algoritmo onde a última peça removida é a primeira a ser recolocada, Isso é exatamente o comportamento LIFO (Last In, First Out) de uma pilha
+
+Por que uma pilha?
+- A ordem de remontagem é sempre o inverso da ordem de desmontagem
+- Inserir e remover só acontecem na cabeça
+- A lista encadeada cresce conforme a necessidade, sem tamanho fixo
+Algumas das operações criadas
+Opção
+Operação
+Descrição
+1
+Remover peça
+Registra a peça que voce removeu do carro e coloca na cabeça da pilha
+2
+Recolocar peça
+tira da pilha e mostra a proxima peça pra colocar que ta na cabeça da pilha
+3
+Ver próxima
+Consulta o topo da pilha sem removê-lo
+4
+Buscar peça
+Informa se a peça foi removida e quantas precisam ser recolocadas antes dela
+5
+Listar remontagem
+Mostra todas as peças na ordem em que elas tem que  ser colocadas
+6
+Trocar danificada
+Marca na lista que a peça foi trocada, nao altera a posição na lista
+Fizemos alguns tratamentos para: pilha sem nada, peça que nao existe, duplicatas, placa de carro invalida e se escolher a opção de sair e tiver peças na bancada
