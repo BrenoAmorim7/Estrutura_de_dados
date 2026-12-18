@@ -9,14 +9,14 @@ ciano    = "\033[96m"
 reset    = "\033[0m"
 
 
-
+#Classe da peça, apenas atribuições Big O(1)
 class Peca:
-    def __init__(self, nome, posicao):
+    def __init__(self, nome, posicao): #Nome da peça e a posição dela no carro Ex: Vela, cabeçote do motor
         self.nome = nome
         self.posicao = posicao
         self.nova = False
 
-    def __str__(self):
+    def __str__(self): 
         estado = " [peça_nova]" if self.nova else ""
         return f"{self.nome} ({self.posicao}){estado}"
 
