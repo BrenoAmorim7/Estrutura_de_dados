@@ -5,6 +5,7 @@ Oficina Mecanica: desmontagem e remontagem usando Pilha (LIFO)
 Um Trabalho pratico de Estruturas de Dados - um pequeno sistema em python, executado no terminal, que simula o controle de peças retiradas de um carro durante um serviço de desmontagem e remontagem.
 
 Um resumo do cenario :
+``` text
 Em uma oficina automotiva  para chegar a uma peça do fundo do motor ou chegar à uma peça que demanda tirar varias outras peças antes, e na hora de montar o mecanico tem que fazer o inverso.
 Oque pode trazer problemas como por exemplo: um mecanico so pra muitos serviços,enquanto ele espera a peça de um determinado carro chegar ele trabalha em outros carros, e o tempo que a peça pode chegar é relativo então se demorar muito a chegar as vezes por conta de ter muitos outros serviços o mecanico pode se confundir ou esqueçer onde determinada peça era na hora de montar. 
 Outro caso plausivel seria no caso do mecanico contrarar um ajudante, por ele ter pouca experiência é comum que se esqueça de como remontar , então desenvolvemos um algoritmo justamente pra ajudar com casos como esses apresentados, um algoritmo onde a última peça removida é a primeira a ser recolocada, Isso é exatamente o comportamento LIFO (Last In, First Out) de uma pilha
@@ -14,7 +15,7 @@ Por que uma pilha?
 - Inserir e remover só acontecem na cabeça
 - A lista encadeada cresce conforme a necessidade, sem tamanho fixo
 Algumas das operações criadas:
-
+```
 
 | Opção | Operação | Descrição |
 |-------|----------|-----------|
@@ -36,7 +37,7 @@ git clone https://github.com/BrenoAmorim7/Estruturas_de_dados.git
 cd Estruturas_de_dados
 python codes/Projeto_Mecanica.py
 ```
-
+``` text
 uma demonstração de como fica o codigo rodando:
 placa do carro em serviço (ex.: ABC1D23): ABC1D23
 --- Carro ABC1D23 ---
@@ -51,17 +52,19 @@ Opção: 1
 Peça: Roda
 Posição: dianteira esquerda
 remoçao registrada
-
+```
 Estrutura de como ficou o codigo:
 
+```
 codes/
 └── Projeto_Mecanica.py
  ├── Peca          # dados da peça (nome, posição, se é nova)
     ├── Node          # nó da lista encadeada
     ├── PilhaPecas    # a pilha e suas operações
     └── menu()        # interface de terminal
+```
 
 Trabalho feito pra apresentação na disciplina Estrutura de dados, UEPB CAMPUS VII , curso Ciencia de dados pelos integrantes:
-Breno nunes amorim – Github -> BrenoAmorim7
-Gustavo Gomes Martins – Github -> dechillon
-Willian Gomes Andrade – Github -> willian-datascientist
+- Breno nunes amorim – Github -> [BrenoAmorim7] (https://github.com/BrenoAmorim7)
+- Gustavo Gomes Martins – Github -> [dechillon] (https://github.com/dechillon)
+- Willian Gomes Andrade – Github -> [willian-datascientist] (https://github.com/willian-datascientist)
