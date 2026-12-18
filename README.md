@@ -14,28 +14,18 @@ Por que uma pilha?
 - Inserir e remover só acontecem na cabeça
 - A lista encadeada cresce conforme a necessidade, sem tamanho fixo
 Algumas das operações criadas
-Opção
-Operação
-Descrição
-1
-Remover peça
-Registra a peça que voce removeu do carro e coloca na cabeça da pilha
-2
-Recolocar peça
-tira da pilha e mostra a proxima peça pra colocar que ta na cabeça da pilha
-3
-Ver próxima
-Consulta o topo da pilha sem removê-lo
-4
-Buscar peça
-Informa se a peça foi removida e quantas precisam ser recolocadas antes dela
-5
-Listar remontagem
-Mostra todas as peças na ordem em que elas tem que  ser colocadas
-6
-Trocar danificada
-Marca na lista que a peça foi trocada, nao altera a posição na lista
-Fizemos alguns tratamentos para: pilha sem nada, peça que nao existe, duplicatas, placa de carro invalida e se escolher a opção de sair e tiver peças na bancada
+O| Opção | Operação | Descrição |
+|-------|----------|-----------|
+| 1 | Remover peça | Registra a peça que você removeu do carro e coloca na cabeça da pilha |
+| 2 | Recolocar peça | Tira da pilha e mostra a próxima peça pra colocar, que está na cabeça da pilha |
+| 3 | Ver próxima | Consulta o topo da pilha sem removê-lo |
+| 4 | Buscar peça | Informa se a peça foi removida e quantas precisam ser recolocadas antes dela |
+| 5 | Listar remontagem | Mostra todas as peças na ordem em que elas têm que ser colocadas |
+| 6 | Trocar danificada | Marca na lista que a peça foi trocada, não altera a posição na lista |
+
+Fizemos alguns tratamentos para: pilha sem nada, peça que não existe, duplicatas, placa de carro inválida e se escolher a opção de sair e tiver peças na bancada.
+
+```bash
 
 Como executa?
 Voce so precisa do  Python 3.8+  instalado
@@ -43,6 +33,8 @@ So usar :
 git clone https://github.com/BrenoAmorim7/Estruturas_de_dados.git
 cd Estruturas_de_dados
 python codes/Projeto_Mecanica.py
+```
+
 uma demonstração de como fica o codigo rodando:
 placa do carro em serviço (ex.: ABC1D23): ABC1D23
 --- Carro ABC1D23 ---
