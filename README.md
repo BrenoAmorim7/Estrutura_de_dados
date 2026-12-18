@@ -25,11 +25,11 @@ O| Opção | Operação | Descrição |
 
 Fizemos alguns tratamentos para: pilha sem nada, peça que não existe, duplicatas, placa de carro inválida e se escolher a opção de sair e tiver peças na bancada.
 
-```bash
 
 Como executa?
 Voce so precisa do  Python 3.8+  instalado
-So usar :
+So usar:
+```bash
 git clone https://github.com/BrenoAmorim7/Estruturas_de_dados.git
 cd Estruturas_de_dados
 python codes/Projeto_Mecanica.py
