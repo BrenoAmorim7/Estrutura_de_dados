@@ -31,14 +31,13 @@ class PilhaPecas:
     def __init__(self):
         self.topo = None
 
-    def remover_peca(self, peca):   
-                            
-                                #retira uma peça uma peça do carro e coloca na cabeça da pilha
+    def remover_peca(self, peca):                       
+        #retira uma peça do carro e coloca na cabeça da pilha
         novo = Node(peca)
         novo.prox = self.topo
         self.topo = novo
 
-    def recolocar_peca(self):       #recoloca a peça, retirando da cabeça da pilha                                                                               
+    def recolocar_peca(self): #recoloca a peça, retirando da cabeça da pilha                                                                               
         if self.topo is None:
             return None
         peca = self.topo.dado
@@ -48,7 +47,7 @@ class PilhaPecas:
     def ver_proxima(self):
         return None if self.topo is None else self.topo.dado
 
-    def buscar(self, nome):     #aqui retorna (a peça, quantas peças tem por cima dela ou no caso de ser a ultima retorna NONE
+    def buscar(self, nome): #aqui retorna (a peça, quantas peças tem por cima dela ou no caso de ser a ultima retorna NONE
 
  
         por_cima = 0
@@ -60,27 +59,29 @@ class PilhaPecas:
             por_cima += 1
         return None
 
-    def trocar_danificada(self, nome):        #aqui a peça esta na bancada e é substituida por outra sem mudar a posição
-
-
+    def trocar_danificada(self, nome): #aqui a peça esta na bancada e é substituida por outra sem mudar a posição
         achado = self.buscar(nome)
         if achado is None:
             return False
         achado[0].nova = True
         return True
 
+    
+    #Função listar, percorre toda a lista, se a lista estiver vazia Big O(1), se não Big O(n)
     def listar(self):  #lista todas as peças retiradas e mostra a ordem de recolocagem
         if self.topo is None:
             print(" Você Não retirou nenhuma peça")
+            return False
         aux = self.topo
         ordem = 1
         while aux is not None:
             print(f"  {ordem}º a recolocar: {aux.dado}")
             aux = aux.prox
             ordem += 1
-
+            
+#Função de interface, a comunicação com o usuário
 def menu():
-
+    #Recebendo a placa do carro com tratamento de erro
     while True:
         carro = input("placa do carro em serviço (ex.: ABC1D23): ").upper()
         carro = carro.replace("-", "").replace(" ", "")
@@ -100,7 +101,7 @@ def menu():
         print(f"{rosa}6-Trocar danificada{reset}")
         print(f"0-Sair")
         op = input("Opção: ").strip()
-
+        
         if op == "1":
             nome = input("Peça: ").strip()
             posicao = input("Posição: ").strip()
