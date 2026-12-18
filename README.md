@@ -27,8 +27,8 @@ Fizemos alguns tratamentos para: pilha sem nada, peça que não existe, duplicat
 
 
 Como executa?
-Voce so precisa do  Python 3.8+  instalado
-So usar:
+Voce so precisa do  Python 3.8+  instalado.
+Só usar:
 ```bash
 git clone https://github.com/BrenoAmorim7/Estruturas_de_dados.git
 cd Estruturas_de_dados
