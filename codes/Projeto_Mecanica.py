@@ -81,7 +81,7 @@ class PilhaPecas:
             
 # função responsável pelo menu e pela interação com o usuário
 def menu():
-    # mantém o menu em execução até o usuário escolher sair.
+    #Recebendo a placa do carro com tratamento de erro.
     while True:
         carro = input("placa do carro em serviço (ex.: ABC1D23): ").upper()
         carro = carro.replace("-", "").replace(" ", "")
@@ -133,7 +133,7 @@ def menu():
                 pilha.listar() #big O(n) se ainda tiverem peças para voltarem ao carro
             break
         else:
-            print("Opção inválida.")
+            print("Opção inválida.") #se nenhuma opção acima for escolhida, esse else acontece e o while repete
 
 
 if __name__ == "__main__":
