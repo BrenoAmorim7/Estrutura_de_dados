@@ -79,9 +79,9 @@ class PilhaPecas:
             aux = aux.prox
             ordem += 1
             
-#Função de interface, a comunicação com o usuário
+# função responsável pelo menu e pela interação com o usuário
 def menu():
-    #Recebendo a placa do carro com tratamento de erro
+    # mantém o menu em execução até o usuário escolher sair.
     while True:
         carro = input("placa do carro em serviço (ex.: ABC1D23): ").upper()
         carro = carro.replace("-", "").replace(" ", "")
@@ -105,36 +105,36 @@ def menu():
         if op == "1":
             nome = input("Peça: ").strip()
             posicao = input("Posição: ").strip()
-            if pilha.buscar(nome): #Chama a função buscar para verificar repetição Big O(n)
+            if pilha.buscar(nome): # chama a função buscar para verificar repetição Big O(n)
                 print("Essa peça já foi removida.")
             else:
                 pilha.remover_peca(Peca(nome, posicao))
                 print("Registrada.")
         elif op == "2":
-            peca = pilha.recolocar_peca() #Big O(1), mexe só no topo
+            peca = pilha.recolocar_peca() #big O(1), mexe só no topo
             print(f"Recolocar: {peca}" if peca else "Não há peças para recolocar.")
         elif op == "3":
-            peca = pilha.ver_proxima() #Big O(1), mostra o topo
+            peca = pilha.ver_proxima() #big O(1), mostra o topo
             print(peca if peca else "Você não desmontou nenhuma peça.")
         elif op == "4":
-            achado = pilha.buscar(input("Peça: ").strip()) #Big O(n), usa a função buscar
+            achado = pilha.buscar(input("Peça: ").strip()) #big O(n), usa a função buscar
             if achado:
                 print(f"{achado[0]} - {achado[1]} peça(s) por cima")
             else:
                 print("Peça não encontrada!!")
         elif op == "5":
-            pilha.listar() #Big O(n)
+            pilha.listar() #big O(n)
         elif op == "6":
-            ok = pilha.trocar_danificada(input("Peça: ").strip()) #Usa buscar, Big O(n)
+            ok = pilha.trocar_danificada(input("Peça: ").strip()) #usa buscar, Big O(n)
             print("Peça trocada." if ok else "Peça não encontrada.")
         elif op == "0":
             if pilha.topo is not None:
                 print("Atenção: ainda há peças fora do carro!")
-                pilha.listar() #Big O(n) se ainda tiverem peças para voltarem ao carro
+                pilha.listar() #big O(n) se ainda tiverem peças para voltarem ao carro
             break
         else:
             print("Opção inválida.")
 
 
-if __name__ == "__main__": #Não rodar imediatamente quando chamar este módulo em outro arquivo
+if __name__ == "__main__":
     menu()
