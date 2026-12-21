@@ -48,8 +48,6 @@ class PilhaPecas:
         return None if self.topo is None else self.topo.dado
 
     def buscar(self, nome): #aqui retorna (a peça, quantas peças tem por cima dela ou no caso de ser a ultima retorna NONE
-
- 
         por_cima = 0
         aux = self.topo
         while aux is not None:
