@@ -16,12 +16,12 @@ class Peca:
         self.posicao = posicao
         self.nova = False
 
-    def __str__(self): 
+    def __str__(self): #Atribuições, Big O(1)
         estado = " [peça_nova]" if self.nova else ""
         return f"{self.nome} ({self.posicao}){estado}"
 
 
-class Node:
+class Node: #Atribuições, Big O(1)
     def __init__(self, peca):
         self.dado = peca
         self.prox = None
@@ -32,12 +32,12 @@ class PilhaPecas:
         self.topo = None
 
     def remover_peca(self, peca):                       
-        #retira uma peça do carro e coloca na cabeça da pilha
+        #retira uma peça do carro e coloca na cabeça da pilha Big O(1)
         novo = Node(peca)
         novo.prox = self.topo
         self.topo = novo
 
-    def recolocar_peca(self): #recoloca a peça, retirando da cabeça da pilha                                                                               
+    def recolocar_peca(self): #recoloca a peça, retirando da cabeça da pilha Big O(1)                                                                               
         if self.topo is None:
             return None
         peca = self.topo.dado
@@ -47,7 +47,7 @@ class PilhaPecas:
     def ver_proxima(self):
         return None if self.topo is None else self.topo.dado
 
-    def buscar(self, nome): #aqui retorna (a peça, quantas peças tem por cima dela ou no caso de ser a ultima retorna NONE
+    def buscar(self, nome): #aqui retorna (a peça, quantas peças tem por cima dela big O(n)
         por_cima = 0
         aux = self.topo
         while aux is not None:
@@ -57,7 +57,7 @@ class PilhaPecas:
             por_cima += 1
         return None
 
-    def trocar_danificada(self, nome): #aqui a peça esta na bancada e é substituida por outra sem mudar a posição
+    def trocar_danificada(self, nome): #aqui a peça esta na bancada e é substituida por outra sem mudar a posição Big O(n)
         achado = self.buscar(nome)
         if achado is None:
             return False
